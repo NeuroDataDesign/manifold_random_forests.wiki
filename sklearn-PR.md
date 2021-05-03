@@ -30,7 +30,7 @@ An implementation that builds exists, but it needs to be tested.
 Sklearn's base tree must be modified to make it oblique. Most of the code can again be reused, but changes need to happen to the add_node and predict function. Memory management is also a major issue to deal with.
 
 ##### Changes required
-1. The oblique tree will need to store a projection vector for each node. Therefore, memory must be dynamically allocated for a 2D DTYPE_t array (indexed by node id) to store the projection vectors. This means that the _resize function needs to be modified to allocate memory, and the __dealloc__ function needs to be modified to free memory.
+1. The oblique tree will need to store a projection vector for each node. Therefore, memory must be dynamically allocated for a 2D DTYPE_t array (indexed by node id) to store the projection vectors. This means that the resize function needs to be modified to allocate memory, and the dealloc function needs to be modified to free memory.
 2. The add_node function needs to be modified to copy over the contents of the projection vector from the ObliqueSplitRecord to the new array. 
 3. The predict function needs to be modified to apply the appropriate projection vector at each node to the data.
 
