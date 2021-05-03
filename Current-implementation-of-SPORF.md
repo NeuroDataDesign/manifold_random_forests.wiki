@@ -6,9 +6,12 @@ The usage of SPORF is exactly the same as scikit-learn's Random Forest algorithm
 2. **feature_combinations** is a float (0.0, n_features) that controls the average number of features to consider at a split. 
 
 To build and run SPORF, simply use the following commands:
->> from oblique_forests.sporf import ObliqueForestClassifier
->> clf = ObliqueForestClassifier(**params)
->> clf.fit(X_train, y_train)
->> y_predict = clf.predict(X_test)
+> from oblique_forests.sporf import ObliqueForestClassifier
+
+> clf = ObliqueForestClassifier(**params)
+
+> clf.fit(X_train, y_train)
+
+> y_predict = clf.predict(X_test)
 
 ### IMPLEMENTATION
